@@ -32,7 +32,7 @@ pip install -r requirements.txt
 
 ## Usage
 
-Run the programm:
+Run the program:
 
 python packet_sniffer.py
 
